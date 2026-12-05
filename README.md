@@ -21,4 +21,4 @@ I design boards, test them (ICT), and write firmware for STM32.
 ![Altium](https://img.shields.io/badge/Altium-0B5FFF?style=flat) ![LTspice](https://img.shields.io/badge/LTspice-0A1F44?style=flat) ![Multisim](https://img.shields.io/badge/Multisim-0B5FFF?style=flat) ![SolidWorks](https://img.shields.io/badge/SolidWorks-0A1F44?style=flat) ![STM32](https://img.shields.io/badge/STM32-0B5FFF?style=flat) ![C](https://img.shields.io/badge/C-FF7A00?style=flat)
 
 ###  Let's connect
-[LinkedIn: Hisham Elnajjar]([https://www.linkedin.com/](https://www.linkedin.com/in/hisham-elnajjar-2551a1351/)) · Open to collaboration on power electronics and PCB projects.
+[LinkedIn: Hisham Elnajjar](https://www.linkedin.com/in/hisham-elnajjar-2551a1351/) · Open to collaboration on power electronics and PCB projects.
