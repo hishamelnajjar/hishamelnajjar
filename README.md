@@ -11,11 +11,13 @@ I design boards, test them (ICT), and write firmware for STM32.
 -  In-Circuit Testing (ICT): fixtures, nets, probes, test program flow
 -  Embedded: STM32 (NUCLEO-G474RE), HAL, TIM1/HRTIM PWM
 
-###  Featured projects
-| Project | Description |
-|---|---|
-| [STM32 3-Phase Inverter PWM](https://github.com/hishamelnajjar/stm32-3phase-inverter-pwm) | 10 kHz complementary PWM with dead-time on G474 |
-| [PCB Design Checklist](https://github.com/hishamelnajjar/pcb-design-checklist) | Pre-fabrication review checklist |
+###  Currently learning
+- Git & GitHub workflow
+- STM32 firmware for power electronics
+- Open-source hardware and PCB design practices
+
+###  Projects
+Coming soon. For now I'm learning from the community.
 
 ###  Tools
 ![Altium](https://img.shields.io/badge/Altium-0B5FFF?style=flat) ![LTspice](https://img.shields.io/badge/LTspice-0A1F44?style=flat) ![Multisim](https://img.shields.io/badge/Multisim-0B5FFF?style=flat) ![SolidWorks](https://img.shields.io/badge/SolidWorks-0A1F44?style=flat) ![STM32](https://img.shields.io/badge/STM32-0B5FFF?style=flat) ![C](https://img.shields.io/badge/C-FF7A00?style=flat)
